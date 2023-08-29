@@ -5,7 +5,9 @@ A. Experimentation (to test OKRs of Strategy) - restate your Strategy from the B
 CLARIFICATION: The experiments are directly related to your OKRs with measurables you specified for your company. So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
 
 A potential experiment would be the generation of a usability study where 300 users of your product with a distribution over your customer demographics of (*****) and present the following questions1) on a ranking of 1-10(1 worst to 10 the best) how do you rate this product/ service overall2) would you recommend this product to others - yes / no3) please rank the X feature of the product/service (1 worst to 10 the best) AND SO On (this is not a completed example so teams do not simply copy and paste --you need to investigate viable OKR experiments and design your own!!!)Then will analyze data for user acceptance rate based on questionnaire answers 
-Another experiment might involve experts observing users using the product/service and ranking use.  Specifically evaluate (BUT GIVE detailed example): 
+Another experiment might involve experts observing users using the product/service and ranking use.  
+Specifically evaluate (BUT GIVE detailed example): 
+
 
 1) Determine whether testers can complete tasks successfully and independently. 
 2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 

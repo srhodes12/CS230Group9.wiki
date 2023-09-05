@@ -29,12 +29,13 @@ E. Strategy: for next 3 to 5 years. In addition, please share at least one case 
 key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer. You must have a minimum of 3 OKRs
 how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs
 how to differentiate from other companies in the field?
+
 CEO (create vision, exec decisions, manages finances, manages growth, employee monitoring, ethical compliance) - Mario
 Project Manager (hiring, plan, resource allocation, assign team leadership, quality assurance) - Ryan
 Marketing (research target audience, campaign planning, social media, digital marketing) - Shane
 Software Engineer (UI/UX design, devops, data science, it, recruiter) - Johnathan
 
-1) Have an MVP (most viable product)
+1) Have an MVP (minimum viable product)
 2) Search for funding
 3) Finish app
 4) Scale

@@ -25,3 +25,24 @@ how to differentiate from other companies in the field?
 
 
 F. Slogan - summary in 6 words or less the company's goals/objectives (here are some I have used for different research projects/labs: brining mobility to the low vision, human-centric vision solving real problems).
+
+
+Important Dates: 
+
+Initial Schedule Report : **Due Sept. 29, 11pm **, Turn iin screen shots to see all of Kanban/Trello board showing detailed Schedule (see above week 5 item) to Canvas->Assignments->Assignment -> ENTREPRENEUR&ETHICS SCHEDULE 
+
+Weekly Progress Reports: -** due 11pm [Oct 15, 22, 29, Nov 5, 12]**- (one posting per group). Make a positing to Canvas->Assignments-> Assignment->Project 3 PROGRESS REPORT Week X
+summary = few sentences describing the work your group accomplished that week
+Trello Screenshot = a screenshots (must see complete board) of the updated Trello board.   You need to update this and move cards around the 3 columns Milestones, In Progress, Completed as you are working on them.
+
+GitHub based Wiki Report & YouTube Presentation: **Due Nov. 30**, 11pmCreate GitHub Repostiory that is public so ALL can see that contains wiki of documentation descirbed above that includes link to YouTube presentation and turn in URL to this GitHub wiki. and post it to Canvas -> Discussions->Entreprenuer&Ethics Submission
+
+In Person Lightening Round Presentation: In our in-person meeting (now via Zoom) scheduled below your group will have approximately 5 minutes to do a speed presentation where you will discuss ITEM 1-Company Name, Long Term Vision, Introduce your Team, Discussion ONE point of your Ethics and Cultural Policies and Discuss one of your Ethics Board Members. This in-person meeting will be recorded for attendance. It is critical you come so you can hear about other presentations. It will help you understand how you will be evaluating others.
+
+Required Class Meetings:    On [ZOOM](https://csueb.zoom.us/j/86534578919) , 
+SECTION 1: 9:30am-10:45 am (T/Th) on Dec. 5, Dec. 7   
+SECTION 2: 9:30am-10:45am (M/W) on Dec. 4, Dec. 6   
+SECTION 3: 12:35pm -1:45pm (M/W) on Dec. 4, Dec. 6
+
+ 
+Peer Review (see top) due 11pm Dec. 8 (you will have points taken off if you do not perform this) - [using shared google document](http://borg.csueastbay.edu/~grewe/CS230/EvalGuidelines/Project_Company_Evaluation.html)

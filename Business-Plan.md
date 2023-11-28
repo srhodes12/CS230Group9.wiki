@@ -28,6 +28,9 @@ Shane is a passionate developer with a knack for taking complex ideas and turnin
 Mario:
 A junior at CSU East Bay, Mario Salinas is majoring in Computer Science. His learning in his classes is being supplemented by extracurricular activities such as hackathon competitions, STEM clubs, and professional development seminars. Mario is an active web developer and likes to work on personal projects that utilize JavaScript, HTML, and CSS. When he is not coding, he can be found hanging out with his friends, playing video games, or volunteering at his church.
 
+![image](https://github.com/srhodes12/CS230Group9/assets/143538132/f17837f3-3639-452c-9b58-3f55e188565b)
+
+
 Ryan:
 As a dynamic tech enthusiast with a profound passion for innovation and a keen aptitude for marketing, I thrive on the intersection of technology and strategic communication. My approach revolves around meticulously researching target audiences, dissecting market trends, and crafting campaigns that not only resonate with the dynamic landscape of the tech industry but also push the boundaries of conventional thinking. Leveraging the power of social media and digital marketing, I am committed to driving innovation and engagement, creating a seamless bridge between cutting-edge technologies and the end-user. With a finger on the pulse of emerging tech trends, I am poised to not only adapt but also lead in an ever-evolving digital landscape, where creativity and strategic insight converge to leave a lasting impact.
 

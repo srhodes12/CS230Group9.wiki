@@ -22,6 +22,9 @@ The Team:
 Shane:
 Shane is a passionate developer with a knack for taking complex ideas and turning them into applicable solutions through efficient and innovative code. With a background in Computer Science, he is one of the founders of Mochi Bites Solutions and focuses on the overall performance of the company, leveraging his previous experience to drive success. By constantly learning new programming languages and developing challenging solo projects, Shane is able to stay up to date and familiar with the latest emerging technologies, allowing him to remain a crucial asset to the company’s application design process while always ensuring industry leading standards with each new application. 
 
+![IMG_0642](https://github.com/srhodes12/CS230Group9/assets/143538132/be069170-9255-4cb2-bc0b-6710dbcff4bb)
+
+
 Mario:
 A junior at CSU East Bay, Mario Salinas is majoring in Computer Science. His learning in his classes is being supplemented by extracurricular activities such as hackathon competitions, STEM clubs, and professional development seminars. Mario is an active web developer and likes to work on personal projects that utilize JavaScript, HTML, and CSS. When he is not coding, he can be found hanging out with his friends, playing video games, or volunteering at his church.
 

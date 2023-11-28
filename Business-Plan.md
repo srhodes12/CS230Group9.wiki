@@ -40,8 +40,11 @@ I will improve app quality as measured by beta testing and user data.
 
 Positions:
 CEO (create vision, exec decisions, manages finances, manages growth, employee monitoring, ethical compliance) - Mario
+
 Project Manager (hiring, plan, resource allocation, assign team leadership, quality assurance) - Ryan
+
 Marketing (research target audience, campaign planning, social media, digital marketing) - Shane
+
 Software Engineer (UI/UX design, dev-ops, data science, it, recruiter) - Johnathan
 
 Our Closest Competitor: _Naked Development Company_

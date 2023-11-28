@@ -22,7 +22,7 @@ The Team:
 Shane:
 Shane is a passionate developer with a knack for taking complex ideas and turning them into applicable solutions through efficient and innovative code. With a background in Computer Science, he is one of the founders of Mochi Bites Solutions and focuses on the overall performance of the company, leveraging his previous experience to drive success. By constantly learning new programming languages and developing challenging solo projects, Shane is able to stay up to date and familiar with the latest emerging technologies, allowing him to remain a crucial asset to the company’s application design process while always ensuring industry leading standards with each new application. 
 
-![IMG_0642 - Resize](https://github.com/srhodes12/CS230Group9/assets/143538132/88c32d9c-6bf7-408f-81d2-5a6309561ce0)
+![IMG_0642 (2)](https://github.com/srhodes12/CS230Group9/assets/143538132/8293786d-974d-4642-be9b-56128abba471)
 
 
 Mario:

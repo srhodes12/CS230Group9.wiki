@@ -4,23 +4,26 @@ A. Experimentation (to test OKRs of Strategy) - restate your Strategy from the B
 
 CLARIFICATION: The experiments are directly related to your OKRs with measurables you specified for your company. So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
 
-OKR: I will fund the company as measured by money collected from ad revenue.
+**OKR: I will fund the company as measured by money collected from ad revenue.**
 
 Experiment:
 
-prototype: link app to advertisement software
+_prototype_: link app to advertisement software
 
-Tool: google ad sense 
+_Tool_: google ad sense 
 
-how to involve customers: release app (app is freez) and register users to app
-‌
-OKR: I will optimize server and hardware resources as measured by the investments through right-size resource allocation.
+_how to involve customers_: release app (app is freez) and register users to app
+**‌**
+**OKR: I will optimize server and hardware resources as measured by the investments through right-size resource allocation.**
 
 Experiment:
 
-prototype: our app will use third party software to host software
+_prototype_: our app will use third party software to host software
+
 tools: cloud flare / google public dns
+
 how to involve customers: we let the customers connect to the backend (access search histories)
+
 OKR: I will improve app quality as measured by beta testing and user data.
 
 Experiment:

@@ -12,9 +12,8 @@ _prototype_: link app to advertisement software
 
 _Tool_: google ad sense 
 
-_how to involve customers_: release app (app is freez) and register users to app
+_how to involve customers_: release app (app is free) and register users to app
 
-<br>
 **OKR: I will optimize server and hardware resources as measured by the investments through right-size resource allocation.**
 
 Experiment:

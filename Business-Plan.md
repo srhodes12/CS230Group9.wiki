@@ -34,8 +34,12 @@ A junior at CSU East Bay, Mario Salinas is majoring in Computer Science. His lea
 Ryan:
 As a dynamic tech enthusiast with a profound passion for innovation and a keen aptitude for marketing, I thrive on the intersection of technology and strategic communication. My approach revolves around meticulously researching target audiences, dissecting market trends, and crafting campaigns that not only resonate with the dynamic landscape of the tech industry but also push the boundaries of conventional thinking. Leveraging the power of social media and digital marketing, I am committed to driving innovation and engagement, creating a seamless bridge between cutting-edge technologies and the end-user. With a finger on the pulse of emerging tech trends, I am poised to not only adapt but also lead in an ever-evolving digital landscape, where creativity and strategic insight converge to leave a lasting impact.
 
+![image](https://github.com/srhodes12/CS230Group9/assets/143538132/c5767a99-3ed3-4f5f-b1d9-776092955889)
+
 Jonathan:
 Jonathan, a skilled software developer, emerged from a small town with an innate passion for technology. Graduated from CSU East Bay with a bachelor's in Computer Science. Jonathan has successfully contributed to a variety of projects, spanning web and mobile applications. Their commitment to continuous learning is evident through active participation in industry events and online courses.
+
+![image](https://github.com/srhodes12/CS230Group9/assets/143538132/77d7a8ca-7849-4872-94b2-6284f8e594db)
 
 OKR's:
 I will fund the company as measured by money collected from investors (angel investors and Kickstarter).

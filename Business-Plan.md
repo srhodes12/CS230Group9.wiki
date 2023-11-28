@@ -25,6 +25,18 @@ _Sponsor hackathons_
 
 D. Teams - Give a picture and a[ biography for each person ](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)in the leadership of your company (which are your groupmates) and discuss their strengths as it I relates to the formation of this startup tech company.[ Read this for more detailed discussion and example.](http://borg.csueastbay.edu/~grewe/CS230/Mat/EthicsInfo/BiosStrengths.html)
 
+Shane:
+Shane is a passionate developer with a knack for taking complex ideas and turning them into applicable solutions through efficient and innovative code. With a background in Computer Science, he is one of the founders of Mochi Bites Solutions and focuses on the overall performance of the company, leveraging his previous experience to drive success. By constantly learning new programming languages and developing challenging solo projects, Shane is able to stay up to date and familiar with the latest emerging technologies, allowing him to remain a crucial asset to the company’s application design process while always ensuring industry leading standards with each new application. 
+
+Ryan:
+As a dynamic tech enthusiast with a profound passion for innovation and a keen aptitude for marketing, I thrive on the intersection of technology and strategic communication. My approach revolves around meticulously researching target audiences, dissecting market trends, and crafting campaigns that not only resonate with the dynamic landscape of the tech industry but also push the boundaries of conventional thinking. Leveraging the power of social media and digital marketing, I am committed to driving innovation and engagement, creating a seamless bridge between cutting-edge technologies and the end-user. With a finger on the pulse of emerging tech trends, I am poised to not only adapt but also lead in an ever-evolving digital landscape, where creativity and strategic insight converge to leave a lasting impact.
+
+Jonathan:
+Jonathan, a skilled software developer, emerged from a small town with an innate passion for technology. Graduated from CSU East Bay with a bachelor's in Computer Science. Jonathan has successfully contributed to a variety of projects, spanning web and mobile applications. Their commitment to continuous learning is evident through active participation in industry events and online courses.
+
+Mario:
+
+
 E. Strategy: for next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future. _Naked Development Company_
 key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer. 
 

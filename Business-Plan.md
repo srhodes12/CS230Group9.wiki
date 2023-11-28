@@ -7,8 +7,8 @@ what are the goals? _Make ethical and efficient applications for our customers_
 where did your idea come from ( a class, a job, a need)? _We thought about hardware, but found that software was more applicable to this class._
 what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
 1) How much data is ethically collectable from our customers?
-2) How to ethically sell data to ad companies?
-3) How to engage users?
+2) How to ethically sell data to ad companies to be profitable?
+3) How to engage users without violating their privacy? 
 
 C. External opportunities that exist -
 here are some ideas you may consider:

@@ -9,7 +9,9 @@ OKR: I will fund the company as measured by money collected from ad revenue.
 Experiment:
 
 prototype: link app to advertisement software
-Tool: google ad sense
+
+Tool: google ad sense 
+
 how to involve customers: release app (app is freez) and register users to app
 ‌
 OKR: I will optimize server and hardware resources as measured by the investments through right-size resource allocation.

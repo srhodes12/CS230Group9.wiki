@@ -28,16 +28,24 @@ _prototype_: release an app that is in the beta stage to users
 
 _tools_: app stores. We will also ask the users the following questions regarding their app experience: 
 <br>
-Initial Impressions:
+<br>
+**Initial Impressions:**
+<br>
 How would you describe your first impressions when you started using the beta version of the app?
 <br>
-Bug Encounters:
+<br>
+**Bug Encounters:**
+<br>
 Did you encounter any bugs or issues while using the app? If so, how were these issues handled by the development team?
 <br>
-Favorite Features:
+<br>
+**Favorite Features:**
+<br>
 Were there any specific features in the beta version that stood out to you or positively surprised you?
 <br>
-Feedback Incorporation:
+<br>
+**Feedback Incorporation:**
+<br>
 Did you feel that the feedback you provided as a beta tester was taken into consideration by the development team? How responsive were they to user input?
 
 _how to involve customers_: provide incentive to users so that they will leave app reviews
